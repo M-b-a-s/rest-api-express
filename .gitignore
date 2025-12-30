@@ -1,0 +1,22 @@
+// add the required files and folders to be ignored by git
+node_modules
+dist
+.env
+.DS_Store
+.vscode
+npm-debug.log
+yarn-error.log
+.idea
+*.log
+*.tsbuildinfo
+coverage
+.cache
+
+.qodo
+*.local
+*.env
+*.env.local
+*.env.development
+*.env.test
+*.env.production
+*.swp
