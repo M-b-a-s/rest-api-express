@@ -20,3 +20,4 @@ coverage
 *.env.test
 *.env.production
 *.swp
+/src/generated/prisma

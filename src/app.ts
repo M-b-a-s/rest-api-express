@@ -1,7 +1,7 @@
 import express from 'express';
 
 // Import Routes
-import movieRoutes from './routes/movieRoutes';
+import movieRoutes from './routes/movie.route';
 
 const app = express();
 
